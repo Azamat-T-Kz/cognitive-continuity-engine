@@ -19,3 +19,14 @@ In a follow-up browser test, ChatGPT recommended starting immediately in its own
 ## Current scope
 
 The browser check runs on demand in a configured synthetic test conversation. These tests show that the verdict can change when the approved decision changes. Accuracy across other projects and unseen examples still needs to be measured.
+
+## How the reply check works
+
+```mermaid
+flowchart LR
+    A["ChatGPT reply in Chrome"] --> B["Local CCE core"]
+    C["SQLite: approved decision"] --> B
+    B -->|"Synthetic reply + decision"| D["Gemini compares them"]
+    D --> E["CCE checks the quote and decision ID"]
+    E --> F["Result shown in Chrome"]
+```
