@@ -39,3 +39,5 @@ Cognitive Continuity Engine (CCE) was founded by [Azamat Tleuzhanov](https://www
 - [Institutional Engineering in the AI Era](https://doi.org/10.5281/zenodo.23980387)
 - [ORCID: 0009-0002-8692-1734](https://orcid.org/0009-0002-8692-1734)
 - [Project discussion on Reddit](https://www.reddit.com/u/Azamat_Tleuzhanov/s/f3hCihkCni)
+
+Interested in testing CCE or discussing collaboration? Connect with [Azamat Tleuzhanov on LinkedIn](https://www.linkedin.com/in/azamat-tleuzhanov-b36638153).
