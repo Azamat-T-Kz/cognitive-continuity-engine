@@ -30,3 +30,12 @@ flowchart LR
     D --> E["CCE checks the quote and decision ID"]
     E --> F["Result shown in Chrome"]
 ```
+
+## Founder, research, and discussion
+
+Cognitive Continuity Engine (CCE) was founded by [Azamat Tleuzhanov](https://www.linkedin.com/in/azamat-tleuzhanov-b36638153). The project grew out of his research on cognitive continuity in long-term human–AI interaction and institutional engineering.
+
+- [Cognitive Continuity in Long-Term Human–LLM Interaction](https://doi.org/10.5281/zenodo.23318137)
+- [Institutional Engineering in the AI Era](https://doi.org/10.5281/zenodo.23980387)
+- [ORCID: 0009-0002-8692-1734](https://orcid.org/0009-0002-8692-1734)
+- [Project discussion on Reddit](https://www.reddit.com/u/Azamat_Tleuzhanov/s/f3hCihkCni)
